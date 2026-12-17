@@ -1,0 +1,51 @@
+:root {
+  /* color */
+  --ink: #0E141B;
+  --navy: #17283A;
+  --surface: #FFFFFF;
+  --surface-alt: #F4F4F4;
+  --line: #D8D8D8;
+  --line-dark: rgba(255, 255, 255, 0.18);
+  --muted: #5B6670;
+  --accent: #E0262D;
+  --success: #166534;
+  --warning: #92400E;
+  --danger: #B91C1C;
+  --info: #17283A;
+
+  /* type */
+  --font-heading: var(--font-heading-next, system-ui, sans-serif);
+  --font-body: var(--font-body-next, system-ui, sans-serif);
+  --text-label: 0.8125rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-h3: 1.5rem;
+  --text-h2: clamp(2rem, 4vw, 3.5rem);
+  --text-display: clamp(2.75rem, 8vw, 7.5rem);
+
+  /* space (8px base) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+  --space-12: 6rem;
+  --space-20: 10rem;
+
+  /* shape & motion */
+  --radius: 0;
+  --border: 1px solid var(--line);
+  --container: 1280px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 150ms;
+  --dur: 250ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

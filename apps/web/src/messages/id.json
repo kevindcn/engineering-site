@@ -1,0 +1,39 @@
+{
+  "common": {
+    "siteTitle": "Portal Engineering & Konstruksi EPC",
+    "tagline": "Kerangka kerja sistem profil perusahaan dan panel admin bilingual.",
+    "switchLanguage": "EN",
+    "goToAdminLogin": "Masuk Admin",
+    "backToHome": "Kembali ke Beranda"
+  },
+  "home": {
+    "eyebrow": "Fase 0 — Pondasi Sistem",
+    "heading": "Arsitektur Web & API Terintegrasi",
+    "description": "Monorepo Next.js dan Hono dengan validasi skema bersama, autentikasi Better Auth, serta dukungan bilingual Indonesia dan Inggris.",
+    "statusLabel": "Status Lingkungan",
+    "webStatus": "Frontend Next.js aktif",
+    "apiLinkLabel": "Endpoint Kesehatan API"
+  },
+  "auth": {
+    "eyebrow": "Panel Admin",
+    "signInTitle": "Masuk ke Akun",
+    "signUpTitle": "Daftar Akun Baru",
+    "nameLabel": "Nama Lengkap",
+    "emailLabel": "Alamat Email",
+    "passwordLabel": "Kata Sandi",
+    "signInButton": "Masuk",
+    "signUpButton": "Daftar",
+    "signOutButton": "Keluar",
+    "switchToSignUp": "Belum punya akun? Daftar",
+    "switchToSignIn": "Sudah punya akun? Masuk",
+    "loadingSession": "Memeriksa sesi aktif...",
+    "noSession": "Belum ada sesi aktif.",
+    "signedInAs": "Masuk sebagai",
+    "roleLabel": "Peran",
+    "successSignIn": "Berhasil masuk.",
+    "successSignUp": "Akun berhasil dibuat dan sesi aktif.",
+    "successSignOut": "Berhasil keluar.",
+    "validationError": "Periksa kembali isian formulir Anda."
+  }
+}
+

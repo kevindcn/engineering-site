@@ -1,0 +1,39 @@
+{
+  "common": {
+    "siteTitle": "Engineering & EPC Construction Portal",
+    "tagline": "Bilingual corporate profile and admin panel foundation.",
+    "switchLanguage": "ID",
+    "goToAdminLogin": "Admin Sign In",
+    "backToHome": "Back to Home"
+  },
+  "home": {
+    "eyebrow": "Phase 0 — System Foundation",
+    "heading": "Integrated Web & API Architecture",
+    "description": "Next.js and Hono monorepo with shared schema validation, Better Auth authentication, and Indonesian/English bilingual support.",
+    "statusLabel": "Environment Status",
+    "webStatus": "Next.js Frontend active",
+    "apiLinkLabel": "API Health Endpoint"
+  },
+  "auth": {
+    "eyebrow": "Admin Panel",
+    "signInTitle": "Sign In to Account",
+    "signUpTitle": "Create New Account",
+    "nameLabel": "Full Name",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "signInButton": "Sign In",
+    "signUpButton": "Sign Up",
+    "signOutButton": "Sign Out",
+    "switchToSignUp": "Need an account? Sign up",
+    "switchToSignIn": "Already have an account? Sign in",
+    "loadingSession": "Checking active session...",
+    "noSession": "No active session.",
+    "signedInAs": "Signed in as",
+    "roleLabel": "Role",
+    "successSignIn": "Signed in successfully.",
+    "successSignUp": "Account created and session active.",
+    "successSignOut": "Signed out successfully.",
+    "validationError": "Please review your form inputs."
+  }
+}
+
