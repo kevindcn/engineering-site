@@ -4,5 +4,7 @@ packages:
   - "e2e"
 
 allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
   esbuild: true
   lefthook: true
