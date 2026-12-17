@@ -1,0 +1,19 @@
+{
+  "name": "@repo/e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@repo/config": "workspace:*",
+    "@types/node": "^22.13.10",
+    "eslint": "^9.24.0",
+    "typescript": "^5.8.2"
+  }
+}
+
