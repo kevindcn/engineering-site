@@ -46,8 +46,12 @@
 - [ ] `.env` ada di `.gitignore`; hanya `.env.example` yang di-commit.
 - [ ] Secret produksi hanya di dashboard hosting.
 - [ ] Secret scanning GitHub dan Dependabot aktif.
-- [ ] `pnpm audit` berjalan di CI; temuan kritis/tinggi diperbaiki.
+- [x] `pnpm audit` berjalan di CI; temuan kritis/tinggi diperbaiki.
 - [ ] Kunci yang pernah bocor dirotasi segera.
+
+### Catatan `overrides` Dependensi (`pnpm-workspace.yaml`)
+- `'postcss@<8.5.23': '^8.5.23'` — `next@15.5.31` mengikat `postcss@8.4.31` pada dependensi paketnya (terverifikasi memakai paket `postcss` eksternal, bukan bundel tersembunyi). Override sempit ini menaikkan hanya versi rentan ke `8.5.35` tanpa melompati mayor Next 15 → 16. Hapus saat Next menaikkan dependensi `postcss` ke `>=8.5.23` atau saat migrasi ke Next mayor baru.
+- `'esbuild@<=0.24.2': '^0.25.0'` — `drizzle-kit@0.31.11` menarik `@esbuild-kit/esm-loader` → `@esbuild-kit/core-utils` yang mengikat `esbuild@0.18.20` (GHSA-67mh-4wv8-2f99, alat CLI/dev). Override sempit ini menaikkan hanya versi rentan ke `0.25.12`; `db:generate` dan `db:migrate` terverifikasi berjalan normal. Hapus saat `drizzle-kit` melepas `@esbuild-kit/*`.
 
 ## 7. Privasi & Kepatuhan
 - [ ] Halaman Kebijakan Privasi tersedia (ID/EN).

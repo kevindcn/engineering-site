@@ -11,3 +11,7 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - next-intl@4.17.4
+
+overrides:
+  'postcss@<8.5.23': '^8.5.23'
+  'esbuild@<=0.24.2': '^0.25.0'
