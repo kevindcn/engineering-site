@@ -7,14 +7,14 @@ Legenda mode: **PLAN** = mode perencanaan / model terkuat · **EXEC** = mode eks
 
 ---
 
-## Fase 0 — Setup Repo  `[ ]`
+## Fase 0 — Setup Repo  `[x]`
 Mode: PLAN lalu EXEC
 - [x] Inisialisasi monorepo pnpm + Turborepo (`apps/web`, `apps/api`, `packages/shared`, `packages/config`, `e2e`)
 - [x] `.node-version`, `.gitignore`, `.env.example`, ESLint/Prettier/tsconfig bersama
 - [x] `apps/web`: Next.js + Tailwind + shadcn/ui + next-intl (kerangka `/id` & `/en`)
 - [x] `apps/api`: Hono + `config/env.ts` (validasi Zod) + endpoint `/health`
-- [ ] Drizzle terhubung ke database dev (Neon/Supabase); migrasi pertama berjalan
-- [ ] Better Auth terpasang di `apps/api`; klien di `apps/web`; login/daftar/logout berfungsi
+- [x] Drizzle terhubung ke database dev (Neon/Supabase); migrasi pertama berjalan
+- [x] Better Auth terpasang di `apps/api`; klien di `apps/web`; login/daftar/logout berfungsi
 - [x] Script root: `dev`, `build`, `lint`, `typecheck`, `test`
 - [x] CI GitHub Actions + hook pre-push
 **DoD:** `pnpm dev` menjalankan web & api; login berhasil; `pnpm lint typecheck test` hijau.
