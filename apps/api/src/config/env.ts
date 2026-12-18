@@ -7,7 +7,7 @@ export const apiEnvSchema = z.object({
   BETTER_AUTH_SECRET: z
     .string()
     .min(32, "BETTER_AUTH_SECRET minimal 32 karakter"),
-  BETTER_AUTH_URL: z.string().url("BETTER_AUTH_URL harus berupa URL valid"),
+  BETTER_AUTH_URL: z.url("BETTER_AUTH_URL harus berupa URL valid"),
   TRUSTED_ORIGINS: z
     .string()
     .min(1, "TRUSTED_ORIGINS wajib diisi")
