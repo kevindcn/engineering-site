@@ -27,7 +27,7 @@
   "devDependencies": {
     "@repo/config": "workspace:*",
     "@tailwindcss/postcss": "^4.1.0",
-    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.0",
     "@types/node": "^22.13.10",
     "@types/react": "^19.1.0",
