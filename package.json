@@ -21,7 +21,7 @@
     "eslint": "^9.39.5",
     "lefthook": "^2.3.3",
     "prettier": "^3.10.3",
-    "turbo": "^2.11.16",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.3"
   }
 }
