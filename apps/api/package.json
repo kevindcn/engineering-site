@@ -18,7 +18,7 @@
     "@repo/shared": "workspace:*",
     "better-auth": "^1.2.5",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.7.6",
+    "hono": "^5.0.6",
     "postgres": "^3.4.5",
     "zod": "^4.6.7"
   },
